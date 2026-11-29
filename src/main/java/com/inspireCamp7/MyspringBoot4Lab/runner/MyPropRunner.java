@@ -23,10 +23,10 @@ public class MyPropRunner implements ApplicationRunner {
 
     @Override
     public void run(ApplicationArguments args) throws Exception {
-        log.info("User Name: " + userName);
-        log.info("Port:" + port);
+        log.info("User Name: {}", userName);
+        log.info("Port:{}", port);
 
-        log.debug("환경변수 User Name: " + myPropProperties.getUserName());
-        log.debug("환경변수 Port:" + myPropProperties.getPort());
+        log.debug("환경변수 User Name: {}", myPropProperties.getUserName());
+        log.debug("환경변수 Port:{}", myPropProperties.getPort());
     }
 }
